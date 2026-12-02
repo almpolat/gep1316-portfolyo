@@ -233,3 +233,95 @@ textarea:focus-visible {
     padding: 8px 6px;
   }
 }
+
+/* ===== Ödev 6 (a): Tema düğmesi ve aydınlık tema ===== */
+.tema-dugmesi {
+  padding: 8px 14px;
+  background: transparent;
+  color: #c5c9e6;
+  border: 2px solid #c5c9e6;
+  border-radius: 20px;
+  font-weight: normal;
+}
+
+/* body'ye "acik-tema" sınıfı eklenince aşağıdaki renkler devreye girer */
+body.acik-tema { background: #f5f6fb; color: #1d2040; }
+body.acik-tema .site-header,
+body.acik-tema .kart,
+body.acik-tema .ilgi li,
+body.acik-tema input,
+body.acik-tema textarea { background: #ffffff; color: #1d2040; border-color: #c9cce3; }
+body.acik-tema h1 { color: #1d2040; }
+body.acik-tema h2 { color: #0f7a5c; }
+body.acik-tema .logo,
+body.acik-tema .unvan,
+body.acik-tema .kart a,
+body.acik-tema td a,
+body.acik-tema footer a { color: #5a3fd8; }
+body.acik-tema .menu a,
+body.acik-tema .tema-dugmesi { color: #1d2040; border-color: #1d2040; }
+body.acik-tema .kart p,
+body.acik-tema caption,
+body.acik-tema .not,
+body.acik-tema footer { color: #4a4f72; }
+body.acik-tema th { color: #1d2040; }
+body.acik-tema td { border-color: #c9cce3; }
+body.acik-tema .kart .etiket { color: #0f7a5c; }
+body.acik-tema a:focus-visible,
+body.acik-tema button:focus-visible,
+body.acik-tema input:focus-visible,
+body.acik-tema textarea:focus-visible { outline-color: #0f7a5c; }
+
+/* ===== Ödev 6 (b): Form uyarıları ===== */
+.hata {
+  color: #ff9db0;
+  font-size: 15px;
+  margin: -6px 0 12px;
+  min-height: 1px;
+}
+input[aria-invalid="true"],
+textarea[aria-invalid="true"] { border: 2px solid #ff9db0; }
+.form-sonuc { color: #33e1b0; margin-top: 12px; font-weight: bold; }
+body.acik-tema .hata { color: #b3123a; }
+body.acik-tema input[aria-invalid="true"],
+body.acik-tema textarea[aria-invalid="true"] { border-color: #b3123a; }
+body.acik-tema .form-sonuc { color: #0f7a5c; }
+
+/* ===== Ödev 6 (c): Fikir makinesi ===== */
+.fikir {
+  background: #1b1f3a;
+  padding: 24px;
+  border-radius: 12px;
+  border-left: 6px solid #33e1b0;
+}
+.fikir button { margin: 8px 0 12px; padding: 12px 18px; }
+.fikir-metni { font-size: 20px; font-weight: bold; color: #ffffff; margin-bottom: 8px; }
+.fikir-sayac { color: #b4b8d6; font-size: 15px; }
+body.acik-tema .fikir { background: #ffffff; border-left-color: #0f7a5c; }
+body.acik-tema .fikir-metni { color: #1d2040; }
+body.acik-tema .fikir-sayac { color: #4a4f72; }
+
+/* ===== Ödev 6: Aydınlatma metni, onay kutusu ve kayıt listesi ===== */
+.aydinlatma {
+  background: #1b1f3a;
+  border-left: 4px solid #b39dff;
+  padding: 12px 16px;
+  margin-bottom: 16px;
+  max-width: 600px;
+}
+.aydinlatma h3 { font-size: 17px; margin-bottom: 4px; }
+.aydinlatma p { color: #c5c9e6; font-size: 15px; }
+.onay { display: flex; gap: 10px; align-items: center; margin-top: 4px; }
+.onay input { width: 20px; height: 20px; margin: 0; }
+.kayitlar { margin-top: 24px; max-width: 600px; }
+.kayitlar h3 { font-size: 18px; margin-bottom: 8px; }
+.kayitlar ul { list-style: none; }
+.kayitlar li { background: #1b1f3a; padding: 10px 14px; margin-bottom: 8px; border-radius: 8px; }
+.kayitlar li strong { color: #33e1b0; }
+#kayit-sil { background: transparent; border: 2px solid #ff9db0; color: #ff9db0; padding: 8px 14px; }
+body.acik-tema .aydinlatma,
+body.acik-tema .kayitlar li { background: #ffffff; }
+body.acik-tema .aydinlatma p { color: #1d2040; }
+body.acik-tema .aydinlatma { border-left-color: #5a3fd8; }
+body.acik-tema .kayitlar li strong { color: #0f7a5c; }
+body.acik-tema #kayit-sil { border-color: #b3123a; color: #b3123a; }
