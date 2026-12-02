@@ -32,7 +32,7 @@ body {
 }
 
 .menu a {
-  color: #8a8fb3;
+  color: #c5c9e6;
   text-decoration: none;
 }
 
@@ -62,7 +62,7 @@ h1 {
 }
 
 .unvan {
-  color: #7c5cff;
+  color: #b39dff;
   margin-bottom: 12px;
 }
 
@@ -95,17 +95,40 @@ h2 {
   border-radius: 12px;
 }
 
+/* DEĞİŞİKLİK 3: Kontrast 3.35:1 → 8.26:1 */
 .kart p {
-  color: #6b7094;
+  color: #b4b8d6;
+}
+
+.kart .etiket {
+  font-size: 14px;
+  color: #33e1b0;
 }
 
 .kart a {
-  color: #7c5cff;
+  color: #b39dff;
 }
 
 table {
   width: 100%;
   border-collapse: collapse;
+}
+
+caption {
+  text-align: left;
+  color: #b4b8d6;
+  margin-bottom: 8px;
+}
+
+th {
+  text-align: left;
+  color: #ffffff;
+  padding: 10px;
+  border-bottom: 2px solid #7c5cff;
+}
+
+td a {
+  color: #b39dff;
 }
 
 td {
@@ -125,13 +148,15 @@ input, textarea {
   background: #1b1f3a;
   border: 1px solid #2c3366;
   color: #e6e6f0;
-  outline: none;
+  font: inherit;
 }
 
 button {
   padding: 12px;
-  background: #7c5cff;
+  background: #5a3fd8;
   color: white;
+  font: inherit;
+  font-weight: bold;
   border: none;
   cursor: pointer;
 }
@@ -139,14 +164,72 @@ button {
 footer {
   text-align: center;
   padding: 20px;
-  color: #6b7094;
+  color: #9ea3c7;
 }
 
+footer a {
+  color: #b39dff;
+}
+
+.not {
+  color: #b4b8d6;
+  margin-bottom: 12px;
+}
+
+/* DEĞİŞİKLİK 2: Tab ile gezerken odaklanan öğe belirgin bir çerçeveyle görünür */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #33e1b0;
+  outline-offset: 2px;
+}
+
+/* DEĞİŞİKLİK 7: "İçeriğe geç" bağlantısı yalnızca odaklanınca görünür */
+.icerige-gec {
+  position: absolute;
+  left: 8px;
+  top: -60px;
+  background: #33e1b0;
+  color: #12142b;
+  padding: 8px 16px;
+  font-weight: bold;
+  z-index: 10;
+}
+
+.icerige-gec:focus {
+  top: 8px;
+}
+
+/* DEĞİŞİKLİK 1: Telefon düzeni – menü logonun altına, kartlar alt alta, etiketler satır kırar */
 @media (max-width: 600px) {
+  .site-header {
+    flex-direction: column;
+    gap: 8px;
+    padding: 16px;
+  }
+  .menu {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 16px;
+  }
   .hero {
     flex-direction: column;
   }
   .hero img {
     width: 100%;
+    height: auto;
+  }
+  h1 {
+    font-size: 32px;
+  }
+  .ilgi ul {
+    flex-wrap: wrap;
+  }
+  .kartlar {
+    flex-direction: column;
+  }
+  th, td {
+    padding: 8px 6px;
   }
 }
