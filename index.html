@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alimert Polat – Oyun Tasarımcısı</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">AP</div>
+    <nav>
+      <ul class="menu">
+        <li><a href="#hakkimda">Hakkımda</a></li>
+        <li><a href="#projeler">Projeler</a></li>
+        <li><a href="#odevler">Ödevler</a></li>
+        <li><a href="#iletisim">İletişim</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="hakkimda">
+      <div class="hero-text">
+        <h1>Alimert Polat</h1>
+        <p class="unvan">Dijital Oyun Tasarımı Öğrencisi</p>
+        <p>Merhaba, ben Alimert. Bahçeşehir Üniversitesi'nde Dijital Oyun Tasarımı okuyorum. Oyunları yalnızca oynamayı değil, nasıl çalıştıklarını anlamayı da seviyorum. Unity ve Unreal Engine 5 ile prototipler geliştiriyor, boş zamanlarımda game jam'lere katılıyorum; kısa sürede bir takımla oyun bitirmek bana her seferinde çok şey öğretiyor. Şu sıralar, UE5 ile geliştirdiğimiz co-op sürü hayatta kalma oyunu REVIAL adlı bitirme projem üzerinde çalışıyorum. Bu dönem Kodlama Okuryazarlığı dersinde Python ve web temellerini yapay zekâyla birlikte öğreniyor, çalışmalarımı bu sayfada bir araya getiriyorum.</p>
+      </div>
+      <img src="gorsel/kumanda.svg" alt="Oyun kumandası">
+    </section>
+
+    <section class="ilgi">
+      <h2>İlgi Alanlarım</h2>
+      <ul>
+        <li>Unity</li>
+        <li>Unreal Engine 5</li>
+        <li>Game jam'ler</li>
+        <li>Oyun mekaniği tasarımı</li>
+      </ul>
+    </section>
+
+    <section id="projeler">
+      <h2>Projelerim</h2>
+      <div class="kartlar">
+        <div class="kart">
+          <h3>REVIAL</h3>
+          <p>Bitirme projesi: Unreal Engine 5 ile geliştirilen co-op sürü hayatta kalma oyunu.</p>
+        </div>
+        <div class="kart">
+          <h3>Game Jam Takım Kayıt Defteri</h3>
+          <p>Python ile yazılmış, takımları sözlük listesinde tutan menülü uygulama.</p>
+          <a href="https://github.com/almpolat/gep1316-portfolyo/blob/main/kayit_defteri.py">Detay</a>
+        </div>
+        <div class="kart">
+          <h3>Steam Net Gelir Hesaplayıcı</h3>
+          <p>Bir oyunun Steam satışından elde edilecek net geliri hesaplayan Python programı.</p>
+          <a href="https://github.com/almpolat/gep1316-portfolyo/blob/main/hesaplayici.py">Detay</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="odevler">
+      <h2>Ders Ödevlerim</h2>
+      <table>
+        <tr>
+          <td><b>Ödev</b></td>
+          <td><b>Konu</b></td>
+        </tr>
+        <tr><td>Ödev 1</td><td>Algoritma ve Akış Şeması</td></tr>
+        <tr><td>Ödev 2</td><td>GitHub İlk Depo</td></tr>
+        <tr><td>Ödev 3</td><td>Python Hesaplayıcı</td></tr>
+        <tr><td>Ödev 4</td><td>Fonksiyon ve Listeler</td></tr>
+      </table>
+    </section>
+
+    <section id="iletisim">
+      <h2>İletişim</h2>
+      <form>
+        <label for="ad">Adınız</label>
+        <input type="text" id="ad" name="ad">
+        <label for="eposta">E-posta</label>
+        <input type="email" id="eposta" name="eposta">
+        <label for="mesaj">Mesajınız</label>
+        <textarea id="mesaj" name="mesaj"></textarea>
+        <button type="submit">Gönder</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Alimert Polat</p>
+  </footer>
+</body>
+</html>
